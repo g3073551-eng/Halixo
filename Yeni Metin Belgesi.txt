@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HalixoBoxPvP</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Press Start 2P', cursive;
+            background: #1b1b1b;
+            color: #fff;
+            text-align: center;
+        }
+        header {
+            background: #ff5722;
+            padding: 30px 0;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        .banner {
+            margin: 20px auto;
+            width: 90%;
+            max-width: 800px;
+            border: 3px solid #ff5722;
+        }
+        .section {
+            padding: 40px 20px;
+        }
+        .button {
+            display: inline-block;
+            margin: 10px;
+            padding: 15px 25px;
+            background: #ff5722;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+        .button:hover {
+            background: #e64a19;
+        }
+        footer {
+            background: #111;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>HalixoBoxPvP</h1>
+        <p>Sunucu IP: <strong>Instagram’dan veriliyor</strong></p>
+    </header>
+
+    <img src="https://via.placeholder.com/800x300.png?text=HalixoBoxPvP+Banner" alt="HalixoBoxPvP Banner" class="banner">
+
+    <div class="section">
+        <h2>Bilgilendirme</h2>
+        <p>BoxPvP Sunucumuz Açılmıştır. Detaylar İnstagram Adresinde Mevcuttur.</p>
+        <a href="https://www.instagram.com/b3rk_cw" target="_blank" class="button">Instagram</a>
+    </div>
+
+    <footer>
+        <p>© 2025 HalixoBoxPvP. Tüm hakları saklıdır.</p>
+    </footer>
+
+</body>
+</html>
